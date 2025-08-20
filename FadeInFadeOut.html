@@ -1,0 +1,61 @@
+<html>
+
+<head>
+    <title>FadeIn / FadeOut</title>
+    <style>
+        #div_1{
+            width: 200px;
+            height: 200px;
+            background-color: aqua;
+            display: none;
+        }
+        #div_2{
+            width: 200px;
+            height: 200px;
+            background-color: bisque;
+            display: none;
+        }
+        #div_3{
+            width: 200px;
+            height: 200px;
+            background-color: magenta;
+            display: none;
+        }
+    </style>
+<body>
+    <div id="div_1"></div>
+    <div id="div_2"></div>
+    <div id="div_3"></div>
+    <button id="btn_fadein">FadeIn</button>
+    <button id="btn_fadeout">FadeOut</button>
+    <button id="btn_fadetoggle">FadeToggle</button>
+    <button id="btn_fadeto">FadeTo</button>
+    <script src="jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn_fadein").click(function(){
+                $("#div_1").fadeIn();
+                $("#div_2").fadeIn("slow");
+                $("#div_3").fadeIn(5000);
+            });
+            $("#btn_fadeout").click(function(){
+                $("#div_1").fadeOut();
+                $("#div_2").fadeOut("fast");
+                $("#div_3").fadeOut(500);
+            });
+             $("#btn_fadetoggle").click(function(){
+                $("#div_1").fadeToggle();
+                $("#div_2").fadeToggle("fast");
+                $("#div_3").fadeToggle(500);
+            });
+            $("#btn_fadeto").click(function(){
+                $("#div_1").fadeTo("slow",0.5);
+                $("#div_2").fadeTo("slow",0.7);
+                $("#div_3").fadeTo("slow",0.2);
+            });
+        });
+    </script>
+</body>
+</head>
+
+</html>

@@ -1,0 +1,104 @@
+<html>
+
+<head>
+    <title>Başlarken</title>
+    <style>
+        .kutu{color: brown;}
+        .mavikutu{background-color: aqua;}
+    </style>
+
+<body>
+    <button>Buton 1</button>
+    <button id="btn_2">Buton 2</button>
+    <button id="btn_3">Buton 3</button>
+    <button id="btn_4">Buton 4</button>
+    <button id="btn_5">Buton 5</button>
+    <button id="btn_6">Buton 6</button>
+    <button id="btn_7">Buton 7</button>
+    <button id="btn_8">Buton 8</button>
+    <button id="btn_9">Buton 9</button>
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor facilis unde libero totam maiores autem beatae</p>
+    <p id="p_2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor facilis unde libero totam maiores autem beatae</p>
+    <p class="kutu">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor facilis unde libero totam maiores autem beatae</p>
+    <p class="kutu">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor facilis unde libero totam maiores autem beatae</p>
+    <p class="mavikutu">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor facilis unde libero totam maiores autem beatae</p>
+    <div class="mavikutu">
+        <p class="kutu">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor facilis unde libero totam maiores autem beatae</p>
+    </div>
+    <ul class="liste">
+        <li>Eleman 1</li>
+        <li>Eleman 2</li>
+        <li>Eleman 3</li>
+        <li>Eleman 4</li>
+        <li>Eleman 5</li>
+    </ul>
+    <table border="1">
+        <tr>
+            <td>1</td>
+            <td>murtaza</td>
+            <td>şuayipoğlu</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>murtaza</td>
+            <td>şuayipoğlu</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>murtaza</td>
+            <td>şuayipoğlu</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>murtaza</td>
+            <td>şuayipoğlu</td>
+        </tr>
+    </table>
+    <script src="jquery-3.7.1.min.js"></script>
+    <script>
+        ///////////////////////////// birinci kullanım/////////////////////////////////////
+        //id olmadığı için tüm button isimli etiketlere aynı şeyi uygular
+        //jquery kullanılırken komutlar "$" ile başlar
+        /*$(document).ready(function () {
+            $("button").click(function () { //$("button") Etiket Seçici
+                $("p").hide();
+            });
+        });*/
+        ///////////////////////////// ikinci kullanım/////////////////////////////////////
+        //id ile ayırdığımızda sadece belirttiğimiz id ye uygular
+        $(document).ready(function(){
+            //$("#btn_2").click(function(){
+            //$("#p_2").hide();});
+            $("#btn_2").click(function(){
+                $(".p_2").hide();
+            });
+            $("#btn_3").click(function(){
+                $(".kutu").hide();
+            });
+            $("#btn_4").click(function(){
+                $("*").hide();
+            });
+            $("#btn_5").click(function(){
+                $(this).hide();
+            });
+            $("#btn_6").click(function(){
+                $("p.mavikutu").hide();//sadece mavikutu isimli paragrafı yok eder div e dokunmaz
+            });
+            $("#btn_7").click(function(){
+                $("p:first").hide();//ilk p etiketli elemanı yok eder
+            });
+            $("#btn_8").click(function(){
+                //$("ul li:first").hide();//ilk li etiketli eleman
+                $(".liste li:first").hide();
+            });
+            $("#btn_9").click(function(){
+                //$("tr:even").hide();//tek olanları gizler
+                $("tr:odd").css("background-color","#ededed");//çift olanları gizler
+            });
+        });
+    </script>
+</body>
+</head>
+
+</html>

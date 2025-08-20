@@ -1,0 +1,42 @@
+<html>
+
+<head>
+    <title>Silme işlemleri</title>
+    <style>
+        .kutu{
+            border: 1px solid silver;
+            font-weight: 900;
+            background-color: aqua;
+        }
+        .buyuk{
+            font-family: calibri;
+            font-size: 20pt;
+        }
+    </style>
+<body>
+    <h3>Get İşlemleri</h3>
+    <div id="d_ekran"><span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid, tempore!</span></div>
+    <h1>En Büyük Başlık</h1>
+    <button id="btn_sinifEkle">Sınıf Ekle</button>
+    <button id="btn_sinifSil">Sınıf Sil</button>
+    <button id="btn_toggle">Toggle</button>
+
+    <script src="jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+           $("#btn_sinifEkle").click(function(){
+            $("#d_ekran").addClass("kutu")
+            $("#d_ekran").addClass("buyuk")
+           })
+           $("#btn_sinifSil").click(function(){
+            $("#d_ekran").removeClass("buyuk")
+           })
+           $("#btn_toggle").click(function(){
+            $("#d_ekran").toggleClass("kutu")
+           })
+        })
+    </script>
+</body>
+</head>
+
+</html>

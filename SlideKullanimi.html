@@ -1,0 +1,54 @@
+<html>
+
+<head>
+    <title>Başlarken</title>
+    <style>
+        h1,h2,h3,h4,h5,h6{margin: 0;padding: 0;}
+        body{
+            font-family: calibri;
+        }
+        .tasiyici{
+            width: 300px;
+        }
+        #baslik{
+            padding: 10px;
+            background-color: silver;
+            color: white;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            border: 1px solid dimgrey;
+            cursor: pointer;
+        }
+        #icerik{
+            border: 1px solid dimgrey;
+            border-top: none;
+            padding: 5px;
+            display: none;
+        }
+
+    </style>
+
+<body>
+    <button id="btn_dur">X</button>
+    <div class="tasiyici">
+    <div id="baslik"><h3>Sıkça Sorulan Soru 1</h3></div>
+    <div id="icerik">Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci nam laudantium officiis quod facilis voluptate ad eos maiores dolorum dolorem nobis, beatae tempora! Natus, nesciunt? Eius ipsam saepe atque amet corporis dolore tenetur commodi. Hic, deleniti eaque accusantium sint libero voluptatem quam dicta fugit odio, modi, assumenda impedit nam ab!</div>
+    </div>
+    
+    <script src="jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#baslik").click(function(){
+                //$("#icerik").slideDown("slow");
+                //$("#icerik").slideUp();
+                $("#icerik").slideToggle();
+            });
+            $("#btn_dur").click(function(){
+                $("#icerik").stop();//animasyonu durdurur
+            })
+        })
+    </script>
+</body>
+</head>
+
+</html>

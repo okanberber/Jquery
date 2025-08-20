@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>Mouse Olayları</title>
+        <body>
+            <h3>Click</h3>
+            <p id="p_1">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Double Click</h3>
+            <p id="p_2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Mouse Enter/Mouse Leave</h3>
+            <p id="p_3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Mouse Down</h3>
+            <p id="p_4">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Mouse up</h3>
+            <p id="p_5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Hover</h3>
+            <p id="p_6">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Focus</h3>
+            <label>İsim : </label>
+            <input type="text" placeholder="isim"><br>
+            <label>Soyisim : </label>
+            <input type="text" placeholder="soyisim">
+            <h3>On</h3>
+            <p id="p_7">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <h3>Çoklu olay</h3>
+            <p id="p_8">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor cum fuga explicabo fugiat molestias sed magnam asperiores iusto eligendi sunt!</p>
+            <script src="jquery-3.7.1.min.js"></script>
+            <script>
+                $(document).ready(function(){
+                    $("#p_1").click(function(){
+                        $(this).hide();
+                    });
+                    $("#p_2").dblclick(function(){
+                        $(this).hide();
+                    });
+                    $("#p_3").mouseenter(function(){
+                        $(this).hide();
+                    });
+                    $("#p_3").mouseleave(function(){
+                        $(this).show();
+                    });
+                    $("#p_4").mousedown(function(){
+                        alert("Mouse Down")
+                    });
+                    $("#p_5").mouseup(function(){
+                        $(this).hide();
+                    });
+                    $("#p_6").hover(function(){
+                        $(this).css("color","red");
+                    },function(){
+                        $(this).css("color","pink");
+                    });
+                    $("input").focus(function(){
+                        $(this).css("background-color","#cccccc");
+                    });
+                     $("input").blur(function(){
+                        $(this).css("background-color","#ffffff");
+                    });
+                    $("#p_7").on("click",function(){
+                        $(this).hide();
+                    });
+                    $("#p_8").on({
+                        mouseenter:function(){
+                            $(this).css("background-color","deeppink");
+                        },
+                        mouseleave:function(){
+                            $(this).css("background-color","bisque");
+                        },
+                        click:function(){
+                            $(this).css("background-color","green");
+                        }
+                    })
+                });
+            </script>
+        </body>
+    </head>
+</html>
